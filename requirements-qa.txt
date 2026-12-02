@@ -1,0 +1,6 @@
+# Scripts de voz, SFX y QA (verificado con Python 3.13)
+numpy
+scipy
+pillow
+playwright        # se usa con el Chrome del sistema: no hace falta `playwright install`
+faster-whisper    # el modelo se descarga la primera vez que se usa

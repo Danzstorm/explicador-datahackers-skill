@@ -1,0 +1,17 @@
+# claves y entornos
+.env
+.env.*
+*.key
+.venv*/
+venv/
+__pycache__/
+node_modules/
+# salidas pesadas o regenerables
+voz/
+*.mp3
+*.wav
+renders/
+.hyperframes/
+mlflow.db
+mlruns/
+salida/

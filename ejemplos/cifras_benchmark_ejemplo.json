@@ -1,0 +1,18 @@
+{
+  "tarea": "sumar 5,000,000 enteros",
+  "for_python_ms": 81.4,
+  "numpy_ms": 1.25,
+  "veces_mas_rapido": 65.0,
+  "repeticiones": 7,
+  "rango_for_ms": [
+    76.8,
+    103.3
+  ],
+  "rango_numpy_ms": [
+    1.19,
+    3.22
+  ],
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "cpu": "x86_64"
+}

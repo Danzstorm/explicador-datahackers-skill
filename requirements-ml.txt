@@ -1,0 +1,6 @@
+# Datos reales para temas de ML/MLOps (verificado con Python 3.13)
+scikit-learn
+mlflow
+evidently
+pandas<3          # evidently 0.7.x falla al importar con pandas 3
+matplotlib

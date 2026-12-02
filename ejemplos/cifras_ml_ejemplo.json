@@ -1,0 +1,38 @@
+{
+  "filas_entrenamiento": 398,
+  "filas_prueba": 171,
+  "columnas": 30,
+  "corridas": [
+    {
+      "nombre": "logreg",
+      "run_id": "4e350725",
+      "accuracy": 0.9298,
+      "f1": 0.9439,
+      "segundos_entrenar": 0.2538
+    },
+    {
+      "nombre": "random_forest",
+      "run_id": "291bdbd1",
+      "accuracy": 0.9532,
+      "f1": 0.963,
+      "segundos_entrenar": 0.1103
+    }
+  ],
+  "drift_evidently": {
+    "columna_desplazada": "mean radius",
+    "metricas_crudas": [
+      {
+        "id": "15e89f895b482f9b84ba7274ed18a106",
+        "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+        "config": {
+          "type": "evidently:metric_v2:DriftedColumnsCount",
+          "drift_share": 0.5
+        },
+        "value": {
+          "count": 1.0,
+          "share": 0.03333333333333333
+        }
+      }
+    ]
+  }
+}
